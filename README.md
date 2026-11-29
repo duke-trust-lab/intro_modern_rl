@@ -18,14 +18,13 @@ Please view the course website for more information: XX
 |-----|-------|------------|
 | **1** | Alignment Cleaning Robot Challenge | Warm up to reinforcement learning |
 | **2** | Tabular RL on FrozenLake: Planning vs Learning | Describe an RL problem as an MDP ⟨S, A, P, R, γ⟩; Compute an optimal value function using Value Iteration (planning; model-based); Learn an optimal action-value function using Q-learning (learning; model-free); Explain how both use Bellman optimality backups |
-| **3** | Reward Design & Failure Modes | Design reward functions and explain behavioral implications; Anticipate unintended behaviors induced by reward optimization; Diagnose and mitigate reward-design failures; Connect reward specification choices to real-world RL failures |
-| **4** | CartPole with DQN Variations | Train a baseline DQN using RL Zoo 3; Diagnose stability via learning curves and evaluation; Implement Dueling DQN; Independently implement Double DQN |
-| **5** | PPO on MiniGrid Dynamic Obstacles | Identify reward misalignment as a cause of RL failure; Understand reward sparsity and long horizons; Apply reward shaping to enable successful learning |
-| **6** | Human-in-the-Loop RL (Part 1) | Design an end-to-end system for collecting human preference data; Construct a small, targeted prompt dataset; Understand how interface, logging, and data-collection choices shape training signals |
-| **7** | Human-in-the-Loop RL (Part 2) | Train a model using preference-based objectives; Compare DPO vs KL-regularized RL; Observe alignment drift and over-optimization |
-| **8** | World Models with DreamerV3 | Explain world-model RL and latent imagination; Describe the DreamerV3 loop; Run DreamerV3 end-to-end and evaluate behavior |
-| **9** | AIRL on Lunar Lander | Explain the difference between RL, IRL, and imitation learning; Describe how AIRL learns rewards adversarially; Evaluate whether learned policies match expert behavior |
-| **10** | Is This the Same Experiment? | Engineer reproducible RL experiments; Separate training from evaluation; Diagnose instability with multi-seed experiments; Detect regressions using golden trajectory tests; Make controlled algorithmic changes |
+| **3** | CartPole with DQN Variations | Train a baseline DQN using RL Zoo 3; Diagnose stability via learning curves and evaluation; Implement Dueling DQN; Independently implement Double DQN |
+| **4** | PPO on MiniGrid Dynamic Obstacles | Identify reward misalignment as a cause of RL failure; Understand reward sparsity and long horizons; Apply reward shaping to enable successful learning |
+| **5** | Human-in-the-Loop RL (Part 1) | Design an end-to-end system for collecting human preference data; Construct a small, targeted prompt dataset; Understand how interface, logging, and data-collection choices shape training signals |
+| **6** | Human-in-the-Loop RL (Part 2) | Train a model using preference-based objectives; Compare DPO vs KL-regularized RL; Observe alignment drift and over-optimization |
+| **7** | World Models with DreamerV3 | Explain world-model RL and latent imagination; Describe the DreamerV3 loop; Run DreamerV3 end-to-end and evaluate behavior |
+| **8** | AIRL on Lunar Lander | Explain the difference between RL, IRL, and imitation learning; Describe how AIRL learns rewards adversarially; Evaluate whether learned policies match expert behavior |
+| **9** | Is This the Same Experiment? | Engineer reproducible RL experiments; Separate training from evaluation; Diagnose instability with multi-seed experiments; Detect regressions using golden trajectory tests; Make controlled algorithmic changes |
 
 ## Additional Code
 Xiaoquan Kong has put together additional code examples beyond the labs, which can be found in the subrepo 'examples'.
