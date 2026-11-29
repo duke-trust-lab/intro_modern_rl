@@ -1,13 +1,13 @@
 # Lab 3
-# Reward Design Lab
+# CartPole with DQN variations using Stable-Baselines3
 
 ### Instructions:
-Follow along with the worksheet packet handed out in class. You will turn this in at the end of class.
+Follow along with the lab notebook, answering the checkpoint questions and filling in the code. 
 
-If following along virtually, you will find a PDF version of this packet in this repo and you can choose between the scenarios outlined in scenarios.md
+[![Open In Collab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/duke-trust-lab/intro_modern_rl/blob/main/lab4/lab4.ipynb)
 
 ### Objectives:
-* Design reward functions for RL systems and explain their behavioral implications
-* Anticipate unintended behaviors induced by reward optimization
-* Diagnose and mitigate reward-design failures through adversarial critique
-* Connect reward specification choices to real-world RL failures
+* Train a baseline DQN on CartPole using RL Zoo 3 (a training harness around Stable-Baselines3).
+* Diagnose stability by inspecting learning curves and evaluation performance.
+* Implement and train Dueling DQN (an architecture change) using Stable-Baselines3 directly.
+* On your own, implement Double DQN
